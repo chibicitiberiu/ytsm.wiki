@@ -49,7 +49,7 @@ The steps are pretty similar to the Windows section, only some commands are slig
 
 3. Install required pip packages:
 
-    `sudo pip3 install --no-cache-dir -r requirements.txt --noreload`
+    `sudo pip3 install --no-cache-dir -r requirements.txt`
 
 Now that all the dependencies are installed, the next stage is to configure the application. By default, application data (the database, logs, thumbnails) is stored in the `/data` directory where the application is installed, but it can be configured by setting a `YTSM_DATA_DIR` environment variable. You can also change some stuff in `/config/config.ini`, such as the database (the default is SQLite, but you can use any database you want). Once you are done customizing, continue with the following steps.
 
@@ -61,6 +61,6 @@ Now that all the dependencies are installed, the next stage is to configure the 
 
 5. Start the server by running the following command. Replace `[port]` with any port you want (the parameter is optional).
 
-    `python3 manage.py runserver [port]`
+    `python3 manage.py runserver [port] --noreload`
 
 6. Open your browser, and go to the address: `localhost:port` (port is what you set previously). The application should now guide you through the rest of the setup.

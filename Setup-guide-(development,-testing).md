@@ -5,7 +5,7 @@ This guide will show how to setup YTSM for development or testing. This is not i
 There are a few dependencies that need to be installed for the program to run, namely `Python 3`, `ffmpeg` and some pip packages.
 
 1. Get latest version of Python 3 from [the official website](https://www.python.org/downloads/), and install it. Make sure Python is in your `PATH` environment variable ([here](https://www.computerhope.com/issues/ch000549.htm) you can find a detailed guide how to add something to the `PATH` environment variable).
-2. Get the right [FFMPEG build](https://ffmpeg.zeranoe.com/builds/) for your installed system, extract it and add it to PATH.
+2. Get the right [FFMPEG build](https://ffmpeg.zeranoe.com/builds/) for your installed system, extract it and add its directory to the `PATH` environment variable.
 3. Clone this repository using git, or download and extract it
 4. Install required pip packages; to do this, open up a command prompt and navigate to the repository folder (Shift + Right click somewhere in the extracted repository - Open Command Window Here), and execute this command: `pip install --no-cache-dir -r requirements.txt`.
 

@@ -1,0 +1,1 @@
+YTSM (YouTube Subscription Manager) is a self-hosted tool which manages your YouTube subscriptions, and downloads files automatically.
